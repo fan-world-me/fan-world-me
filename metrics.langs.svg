@@ -21,27 +21,27 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="126.60237065525736" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="126.60237065525736" y="0" width="94.07369860736017" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="220.67606926261755" y="0" width="86.5320669165872" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="307.20813617920476" y="0" width="74.3916825366313" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="381.599818715836" y="0" width="31.566322537781854" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="413.16614125361787" y="0" width="22.523883872900438" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="435.6900251265183" y="0" width="19.98569510795844" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="455.6757202344768" y="0" width="4.324279765523246" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="135.88302927464494" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="135.88302927464494" y="0" width="114.15601239572266" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="250.0390416703676" y="0" width="75.81616392153802" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="325.85520559190564" y="0" width="65.17921273084852" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="391.03441832275416" y="0" width="27.657232390294997" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="418.69165071304917" y="0" width="19.734585486136872" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="438.42623619918606" y="0" width="17.510719325027516" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="455.93695552421354" y="0" width="4.063044475786511" height="8" fill="#C1F12E"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#A97BFF" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Kotlin
-                    </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Python
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#A97BFF" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Kotlin
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
